@@ -27,7 +27,7 @@ export function renderHeroSection(): string {
                 Explore My Agentic Workflows
               </a>
               <a href="/projects/" class="btn btn-outline-light btn-lg px-5">
-                Explore Games & Film
+                Explore My Projects
               </a>
             </div>
 
