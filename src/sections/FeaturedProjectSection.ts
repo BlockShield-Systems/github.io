@@ -50,9 +50,10 @@ export function renderFeaturedProjectSection(): string {
           </p>
 
           <p class="smd-showcase__text">
-            The project intentionally separates the public brand presence from
-            the actual dashboard application: the main website introduces the
-            project, while the subdomain delivers the live demo.
+            Built with Next.js, React and TypeScript, backed by Neon Postgres,
+            Drizzle and Upstash Redis, with market and weather data from CoinGecko
+            and Open-Meteo. The live application demonstrates API integration,
+            persistence, caching and independent deployment.
           </p>
 
           <div
@@ -75,6 +76,15 @@ export function renderFeaturedProjectSection(): string {
               rel="noopener noreferrer"
             >
               View GitHub Project
+            </a>
+
+            <a
+              class="smd-button smd-button--secondary"
+              href="https://github.com/BlockShield-Systems/swiss-market-dashboard/blob/main/docs/case-study.md"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read Technical Case Study
             </a>
           </div>
         </div>

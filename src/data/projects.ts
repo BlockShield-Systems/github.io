@@ -1,3 +1,5 @@
+import { needleAvailability } from './needle';
+
 export interface ProjectLink {
   label: string;
   url: string;
@@ -7,7 +9,8 @@ export interface ProjectLink {
 export interface Project {
   title: string;
   category: string;
-  status: 'Published' | 'Live' | 'Case Study' | 'In Progress';
+  status: 'Published' | 'Live' | 'Case Study' | 'In Progress' | 'Archived';
+  availabilityNote?: string;
   proofLabel: string;
   summary: string;
   problem: string;
@@ -21,10 +24,75 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'Impressario: The Midnight Show',
+    category: 'Browser Game / Original Creative Production',
+    status: 'Live',
+    proofLabel: '1st place · Impressario Creativity Contest',
+    summary:
+      'A complete 2D action platformer combining authored gameplay, level design, pixel animation, original music and sound with browser delivery and backend engineering.',
+    problem:
+      'Create a coherent, playable theatrical world where mechanics, visual identity and audio work together as one complete experience.',
+    solution:
+      'Built eleven connected sections with integrated tutorials, combat, traversal and a boss encounter. Created the level design, characters, pixel animations and all 95 audio assets, with Phaser and TypeScript powering the client and Cloudflare Workers and D1 supporting ranked runs.',
+    result:
+      'Won first place in the internationally open Impressario Creativity Contest. My game and its presentation were recognised among the most original Genspark community contributions of 2026 so far: Community Manager Mariana Klober described The Midnight Show as “one of the most original things anyone has run with Genspark this year” (5 November 2026). The release demonstrates end-to-end creative and technical ownership.',
+    stack: ['TypeScript', 'Phaser', 'Vite', 'LDtk', 'Cloudflare Workers', 'D1', 'Pixel Animation', 'Original Audio'],
+    links: [
+      {
+        label: 'Play the Game',
+        url: 'https://impressario-midnight-show.contact-541.workers.dev',
+        variant: 'primary'
+      },
+      {
+        label: 'Source & Documentation',
+        url: 'https://github.com/BlockShield-Systems/impressario-midnight-show',
+        variant: 'outline'
+      },
+      {
+        label: "Organisers' Video",
+        url: 'https://www.youtube.com/watch?v=nIZj6QdzhJ0',
+        variant: 'outline'
+      },
+      {
+        label: 'Impressario Ambassador Deck',
+        url: 'https://www.genspark.ai/agents?id=3e6f66b1-2a9a-4c09-a5ea-19e459604a64',
+        variant: 'outline'
+      }
+    ]
+  },
+  {
+    title: 'Y.D. · AI Feature Film & Trailer',
+    category: 'Creative AI / Film Production',
+    status: 'In Progress',
+    proofLabel: 'Public production board and V1 trailer available',
+    summary:
+      'A sci-fi psychological thriller in development, with a planned feature length of approximately 90 minutes. The first trailer tests a continuity-led pipeline from narrative planning to generated footage and editing.',
+    problem:
+      'Translate a long-form fictional story into consistent scenes, characters, environments and dialogue while keeping production decisions and assets traceable.',
+    solution:
+      'Developed 36 narrative beats into 44 production scenes, supported by a Story Bible, character and world references, plates and scene grids. I manually review dialogue, camera language and continuity, using my own photographs and recorded voice references for the protagonist. The public board exposes the production structure and work created so far.',
+    result:
+      'Trailer V1 demonstrates the end-to-end production pipeline. The film remains in development; V2 focuses on a cleaner dialogue and music mix, with accepted video units upscaled individually to 1080p before reassembly.',
+    stack: ['Genspark Media Studio', 'Story Bible', 'Continuity Control', 'Scene Planning', 'Seedance 2.5', 'Topaz Proteus', 'Voice Direction', 'Audio Iteration'],
+    links: [
+      {
+        label: 'Watch Trailer V1',
+        url: 'https://www.genspark.ai/media/present?pid=d0493b2e-0195-49bc-aab1-e3b084795d87&node=n_5ainh7',
+        variant: 'primary'
+      },
+      {
+        label: 'Explore Production Board',
+        url: 'https://www.genspark.ai/media/examples/d0493b2e-0195-49bc-aab1-e3b084795d87?name=Y.D.%20Film%3A%20Prompt-%20und%20Produktionsplan%20anfordern',
+        variant: 'outline'
+      }
+    ]
+  },
+  {
     title: 'Automated Sport Prediction Analyzer',
     category: 'Agentic Workflow',
-    status: 'Published',
-    proofLabel: 'Public Needle template available',
+    status: 'Archived',
+    proofLabel: needleAvailability.label,
+    availabilityNote: needleAvailability.detail,
     summary:
       'A structured sports analysis workflow covering multiple disciplines with layered reasoning, research synthesis and delivery-ready outputs.',
     problem:
@@ -46,17 +114,18 @@ export const projects: Project[] = [
       'Preview of the Automated Sport Prediction Analyzer workflow and output interface.',
     links: [
       {
-        label: 'View Needle Template',
-        url: 'https://needle.app/workflow-templates/automated-sport-prediction-analyzer',
-        variant: 'primary'
+        label: 'Why the Template Is Unavailable',
+        url: needleAvailability.noticeUrl,
+        variant: 'outline'
       }
     ]
   },
   {
     title: 'AI Visual Trend Analyzer & Trend Report Generator',
     category: 'Research Automation',
-    status: 'Published',
-    proofLabel: 'Public Needle template available',
+    status: 'Archived',
+    proofLabel: needleAvailability.label,
+    availabilityNote: needleAvailability.detail,
     summary:
       'A workflow for visual trend discovery, structured reporting and repeatable insight generation for creative and strategic use cases.',
     problem:
@@ -79,17 +148,18 @@ export const projects: Project[] = [
       'Preview of the AI Visual Trend Analyzer workflow and intelligence report structure.',
     links: [
       {
-        label: 'View Needle Template',
-        url: 'https://needle.app/workflow-templates/ai-visual-trend-analyzer-trend-report-generator',
-        variant: 'primary'
+        label: 'Why the Template Is Unavailable',
+        url: needleAvailability.noticeUrl,
+        variant: 'outline'
       }
     ]
   },
   {
     title: 'AI Robotics Intelligence Briefing',
     category: 'AI Briefing System',
-    status: 'Published',
-    proofLabel: 'Public Needle template available',
+    status: 'Archived',
+    proofLabel: needleAvailability.label,
+    availabilityNote: needleAvailability.detail,
     summary:
       'A structured intelligence workflow that transforms robotics-related signals into a readable, multi-section briefing format.',
     problem:
@@ -112,9 +182,9 @@ export const projects: Project[] = [
       'Preview of the AI Robotics Intelligence Briefing workflow and briefing structure.',
     links: [
       {
-        label: 'View Needle Template',
-        url: 'https://needle.app/workflow-templates/ai-robotics-intelligence-briefing-2',
-        variant: 'primary'
+        label: 'Why the Template Is Unavailable',
+        url: needleAvailability.noticeUrl,
+        variant: 'outline'
       }
     ]
   },

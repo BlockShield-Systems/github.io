@@ -17,6 +17,8 @@ export const skills: SkillCategory[] = [
     items: [
       'Vite',
       'TypeScript',
+      'React / Next.js',
+      'Phaser / Browser Games',
       'Bootstrap 5',
       'Responsive Design',
       'Semantic HTML',
@@ -54,6 +56,9 @@ export const skills: SkillCategory[] = [
       'SDXL',
       'Visual Concept Design',
       'Creative AI Pipelines',
+      'Film Pre-Production',
+      'Reference & Continuity Control',
+      'Voice & Audio Direction',
       'Transformation Visuals',
       'Brand-Oriented Output'
     ]
@@ -72,7 +77,10 @@ export const skills: SkillCategory[] = [
       'Automation Thinking',
       'Security Awareness',
       'Platform-Oriented IT',
-      'Technical Architecture'
+      'Technical Architecture',
+      'API Integration & Caching',
+      'Postgres / Redis',
+      'Cloudflare Workers'
     ]
   }
 ];

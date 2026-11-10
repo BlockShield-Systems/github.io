@@ -29,6 +29,19 @@ export function renderAboutSection(): string {
                 AI-powered workflows, creative visual systems, modern frontend implementation and technically meaningful digital solutions.
               </p>
 
+              <p class="text-light mb-4">
+                Since early 2021, I have invested thousands of hours in intensive, self-directed study and hands-on experimentation with AI,
+                model training, machine learning, prompt engineering and retrieval-augmented generation (RAG).
+                That foundation lets me move beyond standard tool use into demanding, original projects that connect technical implementation,
+                creative direction and quality-focused production workflows.
+              </p>
+
+              <p class="text-light mb-4">
+                A full Genspark Genius Ambassador since May 2025, I contribute testing, technical documentation, presentations,
+                workshop development and worldwide community support.
+                <a class="text-info" href="#ambassador-title">Explore my ambassador role and selection</a>.
+              </p>
+
               <p class="text-light mb-0">
                 What makes my profile different is the combination of three normally separate worlds: technical depth, security-oriented thinking and creative AI execution.
                 I am especially interested in systems that are not only impressive on the surface, but architecturally meaningful, operationally useful and visually memorable.

@@ -15,6 +15,143 @@ body.dark {
   color: #e0e0e0;
 }
 
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(9, 11, 18, 0.88);
+  backdrop-filter: blur(16px);
+}
+
+.site-nav__inner,
+.site-nav__links,
+.site-nav__brand {
+  display: flex;
+  align-items: center;
+}
+
+.site-nav__inner {
+  min-height: 72px;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.site-nav__brand {
+  gap: 0.7rem;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav__mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  color: #081018;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+.site-nav__links {
+  gap: clamp(0.65rem, 2vw, 1.6rem);
+}
+
+.site-nav__links a {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.94rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-nav__links a:hover,
+.site-nav__links a[aria-current="page"] {
+  color: var(--primary);
+}
+
+.page-intro {
+  padding: clamp(4rem, 9vw, 7.5rem) 0 clamp(2.5rem, 5vw, 4rem);
+  background:
+    linear-gradient(90deg, rgba(5, 8, 15, 0.88), rgba(5, 8, 15, 0.62)),
+    url("/images/backgrounds/hero-bg-tech-network.webp") center 42% / cover;
+}
+
+.page-intro .lead {
+  max-width: 850px;
+}
+
+.hero--home {
+  min-height: auto !important;
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+.hero--home .display-2 {
+  font-size: clamp(2.7rem, 7vw, 5.5rem);
+}
+
+.hub-card {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.025));
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hub-card:hover,
+.hub-card:focus-visible {
+  transform: translateY(-5px);
+  border-color: rgba(0, 212, 255, 0.45);
+  box-shadow: 0 18px 42px rgba(0, 212, 255, 0.1);
+}
+
+.hub-card:focus-visible,
+.site-nav a:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.hub-card__icon {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border-radius: 1rem;
+  color: var(--primary);
+  background: rgba(0, 212, 255, 0.1);
+  font-size: 1.4rem;
+}
+
+.page-hub {
+  background: linear-gradient(180deg, rgba(9, 11, 18, 0), rgba(10, 20, 34, 0.3));
+}
+
+#main-content {
+  min-height: 75vh;
+}
+
+@media (max-width: 720px) {
+  .site-nav__inner {
+    min-height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding-top: 0.8rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .site-nav__links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+
+  .site-nav__links a {
+    font-size: clamp(0.72rem, 3vw, 0.9rem);
+  }
+}
+
 .hero {
   position: relative;
   overflow: hidden;
@@ -163,6 +300,11 @@ body.dark {
     transform 0.3s ease,
     box-shadow 0.3s ease,
     border-color 0.3s ease;
+}
+
+.logo-card:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
 }
 
 .logo-card:hover,

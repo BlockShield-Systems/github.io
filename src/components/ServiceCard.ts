@@ -19,7 +19,7 @@ export function renderServiceCard(service: Service): string {
           <p class="text-light mb-0">${service.outcome}</p>
         </div>
 
-        <a href="#contact" class="btn btn-outline-light btn-sm">Get in touch</a>
+        <a href="/contact/" class="btn btn-outline-light btn-sm">Get in touch</a>
       </article>
     </div>
   `;

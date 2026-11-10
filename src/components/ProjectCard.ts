@@ -62,6 +62,7 @@ export function renderProjectCard(project: Project): string {
         </p>
 
         <h3 class="h4 text-white fw-bold mb-3">${project.title}</h3>
+        ${project.availabilityNote ? `<p class="text-light border-start border-warning border-3 ps-3 mb-4">${project.availabilityNote}</p>` : ''}
         <p class="text-light mb-4">${project.summary}</p>
 
         ${preview}

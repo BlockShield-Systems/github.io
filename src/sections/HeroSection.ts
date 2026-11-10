@@ -2,7 +2,7 @@ import { renderLogoCard } from '../components/LogoCard';
 
 export function renderHeroSection(): string {
   return `
-    <header id="top" class="hero min-vh-100 d-flex align-items-center">
+    <header id="top" class="hero hero--home min-vh-100 d-flex align-items-center">
       <div class="container">
         <div class="row justify-content-center text-center">
           <div class="col-xl-10">
@@ -19,15 +19,15 @@ export function renderHeroSection(): string {
             </p>
 
             <p class="fs-5 text-secondary mb-5">
-              Demian Lienert
+              Demian Lienert · Contest-winning browser game, live dashboard & AI film production
             </p>
 
             <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mb-5">
-              <a href="#workflows" class="btn btn-primary btn-lg px-5">
+              <a href="/workflows/" class="btn btn-primary btn-lg px-5">
                 Explore My Agentic Workflows
               </a>
-              <a href="#transformations" class="btn btn-outline-light btn-lg px-5">
-                View Transformations
+              <a href="/projects/" class="btn btn-outline-light btn-lg px-5">
+                Explore Games & Film
               </a>
             </div>
 
@@ -35,16 +35,22 @@ export function renderHeroSection(): string {
               ${renderLogoCard({
     image: '/images/logos/twisted4chaos.jpg',
     title: 'Twisted_4_Chaos',
+    url: 'https://www.artstation.com/twisted_4_chaos',
+    linkLabel: 'View ArtStation',
     description: 'Creative AI visuals, cyberpunk aesthetics, and generative art pipelines.'
   })}
               ${renderLogoCard({
     image: '/images/logos/ai-techart.webp',
     title: 'AI-Techart & Dynamics',
+    url: 'https://ai-techart.com',
+    linkLabel: 'Visit AI-Techart',
     description: 'Production-ready AI workflows, modern development, and intelligent digital solutions.'
   })}
               ${renderLogoCard({
     image: '/images/logos/blockshield.webp',
     title: 'BlockShield Systems',
+    url: 'https://github.com/BlockShield-Systems',
+    linkLabel: 'View GitHub',
     description: 'Secure smart-tech thinking, resilient system design, and technical depth with enterprise roots.'
   })}
             </div>

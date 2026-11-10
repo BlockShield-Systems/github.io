@@ -1,16 +1,21 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 import './css/main.css';
+import '../assets/css/swiss-market-dashboard-showcase.css';
+import '../assets/js/swiss-market-dashboard-showcase.js';
 
 import { renderHeroSection } from './sections/HeroSection';
 import { renderWorkflowsSection } from './sections/WorkflowsSection';
 import { renderSkillsSection } from './sections/SkillsSection';
 import { renderFeaturedProjectSection } from './sections/FeaturedProjectSection';
 import { renderProjectsSection } from './sections/ProjectsSection';
+import { renderRecognitionSection } from './sections/RecognitionSection';
 import { renderServicesSection } from './sections/ServicesSection';
 import { renderGallerySection } from './sections/GallerySection';
 import { renderAboutSection } from './sections/AboutSection';
 import { renderContactSection } from './sections/ContactSection';
+import { renderSiteFooter, renderSiteNavigation } from './components/SiteNavigation';
+import { renderPageHubSection, renderPageIntro } from './sections/PageHubSection';
 
 const CONTACT_ENDPOINT = import.meta.env.VITE_CONTACT_ENDPOINT;
 
@@ -26,24 +31,31 @@ document.addEventListener('DOMContentLoaded', () => {
     return;
   }
 
-  app.innerHTML = `
-  ${renderHeroSection()}
-  ${renderWorkflowsSection()}
-  ${renderSkillsSection()}
-  ${renderFeaturedProjectSection()}
-  ${renderProjectsSection()}
-  ${renderServicesSection()}
-  ${renderGallerySection()}
-  ${renderAboutSection()}
-  ${renderContactSection()}
-`;
+  const page = app.dataset.page ?? 'home';
+  const pageContent = renderPage(page);
+  app.innerHTML = `${renderSiteNavigation(`/${page === 'home' ? '' : `${page}/`}`)}${pageContent}${renderSiteFooter()}`;
 
   document.dispatchEvent(new CustomEvent('smd-showcase:ready'));
 
   attachSmoothScrolling();
-  initializeTransformationToggles();
-  initializeContactForm();
+  if (page === 'projects') initializeTransformationToggles();
+  if (page === 'contact') void initializeContactForm();
 });
+
+function renderPage(page: string): string {
+  switch (page) {
+    case 'projects':
+      return `${renderPageIntro('Selected Projects & Proof', 'Projects, games & creative work', 'Explore playable worlds, an AI film in production, a live dashboard and visual concepts.')}${renderFeaturedProjectSection()}${renderProjectsSection()}${renderGallerySection()}`;
+    case 'workflows':
+      return `${renderPageIntro('Agentic Workflows Hub', 'Structured AI workflows', 'Multi-stage systems, retrieval, automation and practical platform-independent workflow engineering.')}${renderWorkflowsSection()}${renderSkillsSection()}${renderServicesSection()}`;
+    case 'about':
+      return `${renderPageIntro('About Demian', 'Technical depth meets creative AI', 'A hands-on path across IT, modern software, AI workflows and original creative technology.')}${renderAboutSection()}${renderRecognitionSection()}`;
+    case 'contact':
+      return `${renderPageIntro('Contact', 'Let’s build something meaningful', 'Share your idea, project or collaboration request and start a focused conversation.')}${renderContactSection()}`;
+    default:
+      return `${renderHeroSection()}${renderPageHubSection()}${renderFeaturedProjectSection()}`;
+  }
+}
 
 function attachSmoothScrolling(): void {
   document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach((anchor) => {

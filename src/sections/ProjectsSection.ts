@@ -10,11 +10,11 @@ export function renderProjectsSection(): string {
             Selected Projects & Proof
           </p>
           <h2 class="display-5 fw-bold text-white">
-            Public workflow assets, visual direction and growing case-study depth
+            Playable worlds, live systems and visible creative workflows
           </h2>
           <p class="lead text-light mx-auto" style="max-width: 920px;">
-            This section connects real workflow systems, visual work and infrastructure direction
-            with public proof, structured outcomes and evolving case-study material.
+            Explore a contest-winning browser game, an AI film production board and trailer,
+            archived Needle workflow projects and visual work — with live links where available and clear availability notes.
           </p>
         </div>
 

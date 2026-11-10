@@ -1,3 +1,5 @@
+import { needleAvailability } from './needle';
+
 export interface Workflow {
   title: string;
   summary: string;
@@ -7,6 +9,7 @@ export interface Workflow {
   stack: string[];
   docUrl?: string;
   diagramUrl?: string;
+  availability?: typeof needleAvailability;
 }
 
 export const workflows: Workflow[] = [
@@ -29,7 +32,7 @@ export const workflows: Workflow[] = [
       'Notion MCP',
       'RAG'
     ],
-    docUrl: 'https://needle.app/workflow-templates/automated-sport-prediction-analyzer'
+    availability: needleAvailability
   },
   {
     title: 'AI-Generative Trend Multi-Workflow',
@@ -50,7 +53,7 @@ export const workflows: Workflow[] = [
       'Google Docs',
       'Microsoft Outlook'
     ],
-    docUrl: 'https://needle.app/workflow-templates/ai-visual-trend-analyzer-trend-report-generator'
+    availability: needleAvailability
   },
   {
     title: 'AI Robotics Intelligence Briefing',
@@ -71,6 +74,6 @@ export const workflows: Workflow[] = [
       'Google Docs',
       'Microsoft Outlook'
     ],
-    docUrl: 'https://needle.app/workflow-templates/ai-robotics-intelligence-briefing-2'
+    availability: needleAvailability
   }
 ];

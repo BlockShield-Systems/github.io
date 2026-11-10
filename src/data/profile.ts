@@ -74,6 +74,18 @@ export const timelineEntries: TimelineEntry[] = [
       'A formal and modern professional base in informatics and systems-oriented technical work, completed with current relevance for modern platform and engineering environments.'
   },
   {
+    period: 'Since Early 2021',
+    title: 'Intensive AI study & practical experimentation',
+    description:
+      'Thousands of hours of self-directed learning across AI, model training, machine learning, prompt engineering and RAG, applied to original technical and creative production workflows.'
+  },
+  {
+    period: 'Since May 2025',
+    title: 'Genspark Genius Ambassador',
+    description:
+      'Invited to join a worldwide cohort of 20 selected from more than 272 applicants; the only member from Switzerland. Contributing tool evaluation, technical documentation, workshops, community moderation and direct developer feedback.'
+  },
+  {
     period: 'Current Direction',
     title: 'AI workflows, technical positioning and creative systems',
     description:

@@ -5,6 +5,10 @@ export function renderWorkflowCard(workflow: Workflow): string {
     <div class="col-12 col-lg-4">
       <article class="workflow-card p-4 h-100">
         <h3 class="h4 text-white fw-bold mb-3">${workflow.title}</h3>
+        ${workflow.availability ? `
+          <p class="text-warning fw-semibold">${workflow.availability.label}</p>
+          <p class="text-light small border-start border-warning border-3 ps-3">${workflow.availability.detail}</p>
+        ` : ''}
         <p class="text-info fw-semibold">${workflow.summary}</p>
 
         <div class="mb-3">
@@ -29,6 +33,7 @@ export function renderWorkflowCard(workflow: Workflow): string {
         </div>
 
         <div class="d-flex flex-wrap gap-3">
+          ${workflow.availability ? `<a href="${workflow.availability.noticeUrl}" class="btn btn-outline-light btn-sm">Why the Template Is Unavailable</a>` : ''}
           ${workflow.docUrl
       ? `
                 <a
