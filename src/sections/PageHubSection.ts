@@ -10,10 +10,10 @@ const destinations = [
   {
     href: '/workflows/',
     icon: 'bi-diagram-3',
-    eyebrow: 'Systems thinking',
-    title: 'AI Workflows',
-    description: 'See historical workflow case studies and the platform-independent tools behind multi-stage AI systems.',
-    action: 'Explore workflows',
+    eyebrow: 'Skills & systems thinking',
+    title: 'Skills & AI Workflows',
+    description: 'Technical range, services and archived multi-stage AI workflow case studies.',
+    action: 'Explore skills & workflows',
   },
   {
     href: '/about/',
