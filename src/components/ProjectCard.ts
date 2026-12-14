@@ -29,7 +29,7 @@ export function renderProjectCard(project: Project): string {
 
   const links = project.links.length
     ? `
-      <div class="d-flex flex-wrap gap-2 mt-4">
+      <div class="project-links mt-4">
         ${project.links
       .map((link) => {
         const isExternal = link.url.startsWith('http');

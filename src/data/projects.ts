@@ -35,8 +35,19 @@ export const projects: Project[] = [
     solution:
       'Built eleven connected sections with integrated tutorials, combat, traversal and a boss encounter. Created the level design, characters, pixel animations and all 95 audio assets, with Phaser and TypeScript powering the client and Cloudflare Workers and D1 supporting ranked runs.',
     result:
-      'Won first place in the internationally open Impressario Creativity Contest. My game and its presentation were recognised among the most original Genspark community contributions of 2026 so far: Community Manager Mariana Klober described The Midnight Show as “one of the most original things anyone has run with Genspark this year” (5 November 2026). The release demonstrates end-to-end creative and technical ownership.',
-    stack: ['TypeScript', 'Phaser', 'Vite', 'LDtk', 'Cloudflare Workers', 'D1', 'Pixel Animation', 'Original Audio'],
+      'Won first place in the internationally open Impressario Creativity Contest. The organisers’ editors produced a tribute video of the game, premiered on their official Twitch stream. My game and its presentation were recognised among the most original Genspark community contributions of 2026 so far: Community Manager Mariana Klober described The Midnight Show as “one of the most original things anyone has run with Genspark this year” (5 November 2026). The release demonstrates end-to-end creative and technical ownership.',
+    stack: [
+      'TypeScript',
+      'Phaser',
+      'Vite',
+      'LDtk',
+      'Cloudflare Workers',
+      'D1',
+      'Pixel Animation',
+      'Original Audio',
+      'Genspark',
+      'AI-Assisted Coding (Human-in-the-Loop)'
+    ],
     links: [
       {
         label: 'Play the Game',
@@ -49,41 +60,59 @@ export const projects: Project[] = [
         variant: 'outline'
       },
       {
-        label: "Organisers' Video",
+        label: 'Tribute Video by the Organisers',
         url: 'https://www.youtube.com/watch?v=nIZj6QdzhJ0',
         variant: 'outline'
       },
       {
-        label: 'Impressario Ambassador Deck',
-        url: 'https://www.genspark.ai/agents?id=3e6f66b1-2a9a-4c09-a5ea-19e459604a64',
+        label: 'Project Presentation (Slides)',
+        url: 'https://www.genspark.ai/slides?project_id=3e6f66b1-2a9a-4c09-a5ea-19e459604a64',
+        variant: 'outline'
+      },
+      {
+        label: 'Contest Soundtrack',
+        url: 'https://youtu.be/s2UU1WfsSxI',
+        variant: 'outline'
+      },
+      {
+        label: 'Cinematic Trailer (50 s)',
+        url: 'https://genspark.genspark.site/api/designer2/serve/dedbbaae-b456-4d8a-8374-8005017af2b6/Trailer.html',
         variant: 'outline'
       }
     ]
   },
   {
-    title: 'Y.D. · AI Feature Film & Trailer',
+    title: 'Y.D. · AI Feature Film in Production',
     category: 'Creative AI / Film Production',
     status: 'In Progress',
-    proofLabel: 'Public production board and V1 trailer available',
+    availabilityNote: 'Trailer V1 is a proof of concept, not a finished cut. It tested whether my reference plates, characters and visual ideas carry from stills into video without model drift, with encouraging results. Given the credit cost of a production this size, I skipped post-production and a V2: the mix is intentionally unpolished, and the film is now being built in story order, scene by scene and shot by shot.',
+    proofLabel: '4:37 min finished · 186-page screenplay · 440+ assets',
     summary:
-      'A sci-fi psychological thriller in development, with a planned feature length of approximately 90 minutes. The first trailer tests a continuity-led pipeline from narrative planning to generated footage and editing.',
+      'A cinematic sci-fi psychological thriller planned at 90+ minutes. I wrote the screenplay and every line of dialogue myself, growing a 7-page plot outline from December 2024 into a 186-page script, and I play the lead: my own appearance, voice and mannerisms are carried consistently into every shot.',
     problem:
-      'Translate a long-form fictional story into consistent scenes, characters, environments and dialogue while keeping production decisions and assets traceable.',
+      'Long-form AI film breaks down without continuity: faces, voices, wardrobe, props and worlds drift from shot to shot, and hundreds of assets quickly become untraceable.',
     solution:
-      'Developed 36 narrative beats into 44 production scenes, supported by a Story Bible, character and world references, plates and scene grids. I manually review dialogue, camera language and continuity, using my own photographs and recorded voice references for the protagonist. The public board exposes the production structure and work created so far.',
+      'Structured 36 narrative beats into 44 production scenes, governed by a multi-section Story Bible and reference plates for characters, costumes, props and environments. Voices are built with ElevenLabs (voice cloning, voice design, text-to-speech, voice changer and voice isolation). Accepted shots are upscaled locally in ComfyUI with RelayVSR 4x, processed in exact five-second segments to stay within GPU memory, then finished in DaVinci Resolve 21: Fairlight for dialogue sync, plus per-shot light and colour correction. Score, music and sound design are produced in Steinberg Cubase with SpectraLayers and Melodyne.',
     result:
-      'Trailer V1 demonstrates the end-to-end production pipeline. The film remains in development; V2 focuses on a cleaner dialogue and music mix, with accepted video units upscaled individually to 1080p before reassembly.',
-    stack: ['Genspark Media Studio', 'Story Bible', 'Continuity Control', 'Scene Planning', 'Seedance 2.5', 'Topaz Proteus', 'Voice Direction', 'Audio Iteration'],
+      '4 min 37 s of finished footage so far, more than 440 generated and curated assets and a public V1 trailer. Production continues scene by scene.',
+    stack: [
+      'Screenwriting',
+      'Story Bible',
+      'Genspark AI Media Studio',
+      'Seedance 2.5',
+      'ElevenLabs Voice Suite',
+      'ComfyUI · RelayVSR',
+      'DaVinci Resolve 21',
+      'Fairlight',
+      'Cubase · SpectraLayers',
+      'Melodyne',
+      'Continuity Control'
+    ],
     links: [
       {
-        label: 'Watch Trailer V1',
-        url: 'https://www.genspark.ai/media/present?pid=d0493b2e-0195-49bc-aab1-e3b084795d87&node=n_5ainh7',
+        label: 'Watch Trailer V1 · Proof of Concept',
+        url: 'https://www.genspark.ai/second-brain/s/7077d887-d109-4c5d-9cfc-5f5ace19b749/b9055e99-57e5-5fdd-a417-14a546c3f047',
         variant: 'primary'
-      },
-      {
-        label: 'Explore Production Board',
-        url: 'https://www.genspark.ai/media/examples/d0493b2e-0195-49bc-aab1-e3b084795d87?name=Y.D.%20Film%3A%20Prompt-%20und%20Produktionsplan%20anfordern',
-        variant: 'outline'
       }
     ]
   },
@@ -220,32 +249,30 @@ export const projects: Project[] = [
     ]
   },
   {
-    title: 'Branding & Graphic Design Proof Collection',
+    title: 'Brand Key Art & Contest Illustration',
     category: 'Brand / Graphic Design',
     status: 'Case Study',
-    proofLabel: 'Selected visual proof and booklet material',
+    proofLabel: '1st place · illustration contest, 1,000+ submissions',
     summary:
-      'A curated collection of graphic-design, visual communication and branding-related proof material across layouts, booklet concepts and presentation assets.',
+      'Large-format brand illustration: panoramic key art rebuilt from low-resolution brand fragments, and a contest illustration that won 1st place from more than 1,000 submissions.',
     problem:
-      'Brand and graphic work is often undervalued when it is not contextualized as part of communication, positioning and system thinking.',
+      'Brand assets arrived as small, compressed fragments in different styles, yet each artwork had to read as one deliberate composition that respects every brand element, mascot and character.',
     solution:
-      'Collected representative materials that show layout awareness, presentation structure, creative consistency and communication-focused design decisions.',
+      'Rebuilt characters, mascots and logos with detailed prompting and extensive manual correction, then unified lighting, perspective, colour and typography into a single coherent scene.',
     result:
-      'Adds a stronger visual proof layer to the website and helps connect creative execution with business-facing communication outcomes.',
-    stack: [
-      'Graphic Design',
-      'Brand Communication',
-      'Layout Systems',
-      'Presentation Design',
-      'Visual Consistency'
-    ],
-    previewImage: '/images/projects/branding-graphic-design-preview.webp',
-    previewAlt:
-      'Preview of branding and graphic design proof materials including booklet and layout examples.',
+      'The contest illustration reached the final three of more than 1,000 entries and won the public community vote. The key art became the visual foundation of the award-winning browser game.',
+    stack: ['Key Art', 'Brand Consistency', 'Character Design', 'Compositing', 'Prompt Engineering', 'Manual Retouching', 'Colour Grading'],
+    previewImage: '/images/recognition/illustration-contest-winner.webp',
+    previewAlt: 'Winning contest illustration: a humorous, detail-dense casino scene with mascots, slot machines and a man splashing into a flooded floor.',
     links: [
       {
-        label: 'Discuss Design Work',
-        url: '#contact',
+        label: 'Compare Key Art Before & After',
+        url: '/projects/#key-art',
+        variant: 'outline'
+      },
+      {
+        label: 'See the Contest Win',
+        url: '/about/#illustration-contest',
         variant: 'outline'
       }
     ]
