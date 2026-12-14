@@ -10,3 +10,4 @@ Thumbs.db
 .env.development.local
 .env.production.local
 .env.*.local
+dist-ssr
