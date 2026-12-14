@@ -1,13 +1,30 @@
 import { renderSectionHeader } from '../components/SectionHeader';
 
 interface Transformation {
+  id?: string;
   title: string;
+  label?: string;
   before: string;
   after: string;
+  beforeAlt?: string;
+  afterAlt?: string;
   description: string;
+  wide?: boolean;
 }
 
 const transformations: Transformation[] = [
+  {
+    id: 'key-art',
+    title: 'Low-Res Brand Fragments → Panoramic Key Art',
+    label: 'Real Brand Work · Key Art',
+    before: 'low-res-brand-assets-before.webp',
+    after: 'panoramic-key-art-after.webp',
+    beforeAlt: 'Small, compressed source assets in inconsistent styles: mascots, characters, a logo and a host photo.',
+    afterAlt: 'Finished panoramic key art uniting all characters, the logo and the host in one coherent scene.',
+    description:
+      'Compressed, mismatched source fragments rebuilt into one coherent, on-brand composition — later the visual foundation of the award-winning browser game.',
+    wide: true
+  },
   {
     title: 'Traditional Home → Smart Home',
     before: 'traditional-home-4k-before.webp',
@@ -104,33 +121,33 @@ export function renderGallerySection(): string {
       <div class="container">
         ${renderSectionHeader({
     eyebrow: 'Transformations Gallery',
-    title: 'Visual Before & After Concepts',
+    title: 'Visual Before & After',
     description:
-      'A curated visual gallery showing how legacy, ordinary, or static environments can be reimagined into intelligent, branded, and future-oriented concepts. Use the before/after controls on each card to compare both states directly.'
+      'Real brand work and visual concepts: how fragmented, legacy or static material becomes coherent, branded and future-oriented imagery. Use the before/after controls on each card to compare both states directly.'
   })}
 
         <div class="row g-4">
           ${transformations
       .map(
         (t, index) => `
-                <div class="col-12 col-md-6">
+                <div class="${t.wide ? 'col-12' : 'col-12 col-md-6'}"${t.id ? ` id="${t.id}"` : ''}>
                   <article class="transformation-card h-100">
                     <div
-                      class="transformation-media"
+                      class="transformation-media${t.wide ? ' transformation-media--wide' : ''}"
                       data-transformation-card
                       data-view="before"
                     >
                       <img
                         src="${getTransformationImagePath(t.before)}"
                         class="before-img transformation-image"
-                        alt="${t.title} before transformation"
+                        alt="${t.beforeAlt ?? `${t.title} before transformation`}"
                         loading="${index < 2 ? 'eager' : 'lazy'}"
                         decoding="async"
                       />
                       <img
                         src="${getTransformationImagePath(t.after)}"
                         class="after-img transformation-image"
-                        alt="${t.title} after transformation"
+                        alt="${t.afterAlt ?? `${t.title} after transformation`}"
                         loading="lazy"
                         decoding="async"
                       />
@@ -170,7 +187,7 @@ export function renderGallerySection(): string {
                       <div class="transformation-overlay-bottom">
                         <div class="transformation-content">
                           <p class="transformation-top-label mb-2">
-                            Concept Transformation
+                            ${t.label ?? 'Concept Transformation'}
                           </p>
                           <h3 class="transformation-title mb-2">${t.title}</h3>
                           <p class="transformation-description mb-0">

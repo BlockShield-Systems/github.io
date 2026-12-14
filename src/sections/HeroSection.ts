@@ -18,16 +18,16 @@ export function renderHeroSection(): string {
               Built on 25+ years of deep hands-on involvement across IT, software, automation, AI and creative technology. I design production-ready workflows, modern digital solutions and visually distinctive AI-driven systems.
             </p>
 
-            <p class="fs-5 text-secondary mb-5">
-              Demian Lienert · Contest-winning browser game, live dashboard & AI film production
+                        <p class="fs-5 text-secondary mb-5">
+              Demian Lienert · Full-Stack Developer & Creative Technologist · AI Workflows · Web & Game Dev · Sound, Graphic & Video Design
             </p>
 
             <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mb-5">
-              <a href="/workflows/" class="btn btn-primary btn-lg px-5">
-                Explore My Agentic Workflows
-              </a>
-              <a href="/projects/" class="btn btn-outline-light btn-lg px-5">
+              <a href="/projects/" class="btn btn-primary btn-lg px-5">
                 Explore My Projects
+              </a>
+              <a href="/workflows/" class="btn btn-outline-light btn-lg px-5">
+                Skills & AI Workflows
               </a>
             </div>
 

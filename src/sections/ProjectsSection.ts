@@ -2,6 +2,8 @@ import { projects } from '../data/projects';
 import { renderProjectCard } from '../components/ProjectCard';
 
 export function renderProjectsSection(): string {
+  const activeProjects = projects.filter((project) => project.status !== 'Archived');
+
   return `
     <section id="projects" class="py-5">
       <div class="container">
@@ -13,14 +15,19 @@ export function renderProjectsSection(): string {
             Playable worlds, live systems and visible creative workflows
           </h2>
           <p class="lead text-light mx-auto" style="max-width: 920px;">
-            Explore a contest-winning browser game, an AI film production board and trailer,
-            archived Needle workflow projects and visual work — with live links where available and clear availability notes.
+            Explore a contest-winning browser game, an AI feature film in production,
+            a live dashboard and visual work — with live links where available.
           </p>
         </div>
 
         <div class="row g-4">
-          ${projects.map((project) => renderProjectCard(project)).join('')}
+          ${activeProjects.map((project) => renderProjectCard(project)).join('')}
         </div>
+
+        <p class="text-secondary text-center mt-5 mb-0">
+          Looking for earlier multi-stage AI workflow case studies?
+          <a class="text-info" href="/workflows/#workflows">See the workflow archive</a>.
+        </p>
 
         <div class="workflow-highlight mt-5 p-4 p-lg-5">
           <h3 class="h4 text-white fw-bold mb-3">Why this proof layer matters</h3>

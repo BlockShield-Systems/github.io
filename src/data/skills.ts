@@ -82,5 +82,28 @@ export const skills: SkillCategory[] = [
       'Postgres / Redis',
       'Cloudflare Workers'
     ]
+  },
+  {
+    icon: 'bi-soundwave',
+    title: 'Audio, Music & Post-Production',
+    description:
+      'More than 25 years of self-taught music production, sound design and mixing, from composition to final dialogue and score mix.',
+    focus:
+      'I treat sound as half of the picture: dialogue clarity, score, SFX and sync decide whether visual work feels finished. Produced in my own studio with an RME Fireface UCX interface and ADAM Audio monitoring.',
+    items: [
+      'Steinberg Cubase',
+      'SpectraLayers',
+      'Melodyne',
+      'Adobe Audition',
+      'DaVinci Resolve · Fairlight',
+      'Native Instruments · Kontakt',
+      'Omnisphere · Trilian',
+      'Serum 2',
+      'EastWest Play',
+      'XLN XO',
+      'ElevenLabs Voice & Music',
+      'Sound Design',
+      'Mixing & Mastering'
+    ]
   }
 ];
