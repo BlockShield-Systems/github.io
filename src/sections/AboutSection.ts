@@ -37,7 +37,7 @@ export function renderAboutSection(): string {
               </p>
 
               <p class="text-light mb-4">
-                A full Genspark Genius Ambassador since May 2025, I contribute testing, technical documentation, presentations,
+                A full Genspark Genius Ambassador since May 2026, I contribute testing, technical documentation, presentations,
                 workshop development and worldwide community support.
                 <a class="text-info" href="#ambassador-title">Explore my ambassador role and selection</a>.
               </p>

@@ -19,7 +19,7 @@ export function renderRecognitionSection(): string {
             </figcaption>
           </figure>
           <div class="mb-5" aria-labelledby="ambassador-title">
-            <h3 id="ambassador-title" class="h3 text-white fw-bold mb-3">Genspark Genius Ambassador · since May 2025</h3>
+            <h3 id="ambassador-title" class="h3 text-white fw-bold mb-3">Genspark Genius Ambassador · since May 2026</h3>
             <p class="text-light">
               One of 20 ambassadors selected worldwide from a field of more than 272 applicants, and the only member from Switzerland.
               I was invited to join rather than applying myself, after identifying opportunities to improve AI tools and producing
